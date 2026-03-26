@@ -1,0 +1,27 @@
+{
+  "name": "js-backend",
+  "version": "1.0.0",
+  "description": "a basic js backend to deploy",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rahi-padwal/js_backend_basics.git"
+  },
+  "keywords": [
+    "node",
+    "chai"
+  ],
+  "author": "rahi padwal",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Rahi-padwal/js_backend_basics/issues"
+  },
+  "homepage": "https://github.com/Rahi-padwal/js_backend_basics#readme",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1"
+  }
+}
